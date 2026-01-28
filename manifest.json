@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "PWA for Discord",
+  "description": "Adjusts Discord for better PWA support",
+  "version": "0.1.0",
+  "icons": {
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "content.js"
+      ],
+      "matches": [
+        "https://discord.com/app*",
+        "https://discord.com/channels/*"
+      ]
+    }
+  ]
+}
